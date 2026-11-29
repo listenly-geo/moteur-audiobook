@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "periode": [
-    "2026-08-30",
-    "2026-11-26"
+    "2026-08-31",
+    "2026-11-27"
   ],
   "pages_indexees": 35,
-  "total_clics": 38,
-  "total_impressions": 325,
+  "total_clics": 37,
+  "total_impressions": 324,
   "top_requete": {
     "requete": "audiobooklab",
     "clics": 14,
@@ -19,6 +19,6 @@
     "clics": 30,
     "impressions": 128,
     "ctr": 0.2344,
-    "position": 11.0
+    "position": 10.7
   }
 }
