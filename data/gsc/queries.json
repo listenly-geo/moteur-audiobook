@@ -1,9 +1,9 @@
 [
   {
     "requete": "audiobooklab",
-    "clics": 14,
+    "clics": 13,
     "impressions": 42,
-    "ctr": 0.3333,
+    "ctr": 0.3095,
     "position": 2.6
   },
   {
@@ -44,9 +44,9 @@
   {
     "requete": "audiobooks lab",
     "clics": 1,
-    "impressions": 2,
-    "ctr": 0.5,
-    "position": 5
+    "impressions": 1,
+    "ctr": 1,
+    "position": 1
   },
   {
     "requete": "@🐰: audiobooklabs.com",
@@ -54,13 +54,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 3
-  },
-  {
-    "requete": "audible format",
-    "clics": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 61
   },
   {
     "requete": "audio books lab",
