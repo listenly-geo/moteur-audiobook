@@ -1,10 +1,10 @@
 [
   {
     "url": "https://www.audiobooklab.fr/",
-    "clics": 30,
-    "impressions": 128,
-    "ctr": 0.2344,
-    "position": 10.6
+    "clics": 31,
+    "impressions": 132,
+    "ctr": 0.2348,
+    "position": 10.4
   },
   {
     "url": "https://www.audiobooklab.fr/mentions-legales/",
@@ -68,6 +68,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 9
+  },
+  {
+    "url": "https://audiobooklab.fr/blog-audiobook/comment-definir-mon-univers-litteraire-en-un-seul-mot-et-comment-eviter-les-faux.html",
+    "clics": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/comment-enseigner-lecriture-a-des-eleves-paralyses-par-les-normes-grammaticales.html",
@@ -177,9 +184,9 @@
   {
     "url": "https://audiobooklab.fr/blog-audiobook/le-succes-phenomenal-de-sorciere-change-t-il-quelque-chose-a-la-facon-decrire-po.html",
     "clics": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 9
+    "position": 5
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/pourquoi-choisir-un-pseudonyme-et-comment-decider-lequel.html",

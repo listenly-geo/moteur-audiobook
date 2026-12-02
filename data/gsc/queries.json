@@ -21,6 +21,13 @@
     "position": 4
   },
   {
+    "requete": "audiobooks lab",
+    "clics": 2,
+    "impressions": 2,
+    "ctr": 1,
+    "position": 1
+  },
+  {
     "requete": "alexis robino",
     "clics": 1,
     "impressions": 1,
@@ -40,13 +47,6 @@
     "impressions": 19,
     "ctr": 0.0526,
     "position": 23.4
-  },
-  {
-    "requete": "audiobooks lab",
-    "clics": 1,
-    "impressions": 1,
-    "ctr": 1,
-    "position": 1
   },
   {
     "requete": "@🐰: audiobooklabs.com",
