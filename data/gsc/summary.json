@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "periode": [
-    "2026-09-06",
-    "2026-12-03"
+    "2026-09-07",
+    "2026-12-04"
   ],
   "pages_indexees": 37,
   "total_clics": 38,
-  "total_impressions": 347,
+  "total_impressions": 355,
   "top_requete": {
     "requete": "audiobooklab",
     "clics": 13,
@@ -17,8 +17,8 @@
   "top_page": {
     "url": "https://www.audiobooklab.fr/",
     "clics": 31,
-    "impressions": 138,
-    "ctr": 0.2246,
-    "position": 10.7
+    "impressions": 140,
+    "ctr": 0.2214,
+    "position": 10.5
   }
 }
