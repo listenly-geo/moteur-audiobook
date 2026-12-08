@@ -2,9 +2,9 @@
   {
     "url": "https://www.audiobooklab.fr/",
     "clics": 29,
-    "impressions": 134,
-    "ctr": 0.2164,
-    "position": 10.4
+    "impressions": 136,
+    "ctr": 0.2132,
+    "position": 10.3
   },
   {
     "url": "https://www.audiobooklab.fr/mentions-legales/",
@@ -40,6 +40,13 @@
     "impressions": 6,
     "ctr": 0.1667,
     "position": 4.7
+  },
+  {
+    "url": "https://www.audiobooklab.fr/auteurs/",
+    "clics": 1,
+    "impressions": 39,
+    "ctr": 0.0256,
+    "position": 2.1
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/combien-dheures-par-jour-faut-il-ecrire-pour-etre-productif-en-tant-que-romancie.html",
@@ -135,9 +142,9 @@
   {
     "url": "https://audiobooklab.fr/blog-audiobook/comment-preparer-un-entretien-litteraire-en-profondeur-sans-se-noyer-dans-la-doc.html",
     "clics": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 4
+    "position": 10.2
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/comment-produire-du-sens-sans-ecrire-des-paroles-au-sens-traditionnel-du-terme.html",
@@ -224,16 +231,9 @@
     "position": 7
   },
   {
-    "url": "https://www.audiobooklab.fr/auteurs/",
-    "clics": 0,
-    "impressions": 38,
-    "ctr": 0,
-    "position": 2.1
-  },
-  {
     "url": "https://www.audiobooklab.fr/catalogue/",
     "clics": 0,
-    "impressions": 27,
+    "impressions": 28,
     "ctr": 0,
     "position": 2.3
   },
