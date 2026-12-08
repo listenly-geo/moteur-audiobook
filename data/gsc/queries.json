@@ -2,23 +2,16 @@
   {
     "requete": "audiobooklab",
     "clics": 13,
-    "impressions": 42,
-    "ctr": 0.3095,
+    "impressions": 41,
+    "ctr": 0.3171,
     "position": 2.6
   },
   {
     "requete": "audiobooklabs",
     "clics": 5,
-    "impressions": 16,
-    "ctr": 0.3125,
-    "position": 2.2
-  },
-  {
-    "requete": "audio book labs",
-    "clics": 2,
-    "impressions": 3,
-    "ctr": 0.6667,
-    "position": 4
+    "impressions": 15,
+    "ctr": 0.3333,
+    "position": 2.3
   },
   {
     "requete": "audiobooks lab",
@@ -35,11 +28,11 @@
     "position": 21
   },
   {
-    "requete": "audio book lab",
+    "requete": "audio book labs",
     "clics": 1,
-    "impressions": 1,
-    "ctr": 1,
-    "position": 1
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 5.5
   },
   {
     "requete": "audiobook lab",
@@ -84,20 +77,6 @@
     "position": 19.7
   },
   {
-    "requete": "audiobooks labs",
-    "clics": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 6
-  },
-  {
-    "requete": "audiobookslab",
-    "clics": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 66
-  },
-  {
     "requete": "audiobookslab.com",
     "clics": 0,
     "impressions": 1,
@@ -110,13 +89,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 1
-  },
-  {
-    "requete": "format audiobook",
-    "clics": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 79
   },
   {
     "requete": "murielle joudet",
