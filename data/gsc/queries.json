@@ -2,8 +2,8 @@
   {
     "requete": "audiobooklab",
     "clics": 13,
-    "impressions": 41,
-    "ctr": 0.3171,
+    "impressions": 40,
+    "ctr": 0.325,
     "position": 2.6
   },
   {
@@ -16,9 +16,9 @@
   {
     "requete": "audiobooks lab",
     "clics": 2,
-    "impressions": 2,
-    "ctr": 1,
-    "position": 1
+    "impressions": 3,
+    "ctr": 0.6667,
+    "position": 2.3
   },
   {
     "requete": "alexis robino",
@@ -51,9 +51,9 @@
   {
     "requete": "audio books lab",
     "clics": 0,
-    "impressions": 8,
+    "impressions": 7,
     "ctr": 0,
-    "position": 42.1
+    "position": 36.4
   },
   {
     "requete": "audio books labs",

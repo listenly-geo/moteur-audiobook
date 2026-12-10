@@ -4,14 +4,14 @@
     "clics": 29,
     "impressions": 136,
     "ctr": 0.2132,
-    "position": 10.3
+    "position": 10.0
   },
   {
     "url": "https://www.audiobooklab.fr/mentions-legales/",
     "clics": 3,
-    "impressions": 27,
-    "ctr": 0.1111,
-    "position": 4.2
+    "impressions": 26,
+    "ctr": 0.1154,
+    "position": 4.3
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/comment-le-travail-editorial-peut-il-sauver-un-manuscript-et-pourquoi-est-ce-dou.html",
@@ -44,8 +44,8 @@
   {
     "url": "https://www.audiobooklab.fr/auteurs/",
     "clics": 1,
-    "impressions": 39,
-    "ctr": 0.0256,
+    "impressions": 38,
+    "ctr": 0.0263,
     "position": 2.1
   },
   {
@@ -93,7 +93,7 @@
   {
     "url": "https://audiobooklab.fr/blog-audiobook/comment-gerer-la-complexite-dun-recit-a-plusieurs-lignes-narratives-entremelees.html",
     "clics": 0,
-    "impressions": 6,
+    "impressions": 5,
     "ctr": 0,
     "position": 8
   },
@@ -142,9 +142,9 @@
   {
     "url": "https://audiobooklab.fr/blog-audiobook/comment-preparer-un-entretien-litteraire-en-profondeur-sans-se-noyer-dans-la-doc.html",
     "clics": 0,
-    "impressions": 4,
+    "impressions": 6,
     "ctr": 0,
-    "position": 10.2
+    "position": 9
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/comment-produire-du-sens-sans-ecrire-des-paroles-au-sens-traditionnel-du-terme.html",
@@ -233,21 +233,21 @@
   {
     "url": "https://www.audiobooklab.fr/catalogue/",
     "clics": 0,
-    "impressions": 28,
+    "impressions": 27,
     "ctr": 0,
     "position": 2.3
   },
   {
     "url": "https://www.audiobooklab.fr/contact/",
     "clics": 0,
-    "impressions": 23,
+    "impressions": 22,
     "ctr": 0,
-    "position": 2.2
+    "position": 2.3
   },
   {
     "url": "https://www.audiobooklab.fr/privacy-policy/",
     "clics": 0,
-    "impressions": 20,
+    "impressions": 19,
     "ctr": 0,
     "position": 2.8
   },
