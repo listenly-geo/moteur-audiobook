@@ -1,16 +1,16 @@
 [
   {
     "requete": "audiobooklab",
-    "clics": 13,
-    "impressions": 40,
-    "ctr": 0.325,
+    "clics": 14,
+    "impressions": 41,
+    "ctr": 0.3415,
     "position": 2.6
   },
   {
     "requete": "audiobooklabs",
     "clics": 5,
-    "impressions": 15,
-    "ctr": 0.3333,
+    "impressions": 13,
+    "ctr": 0.3846,
     "position": 2.3
   },
   {
@@ -75,6 +75,13 @@
     "impressions": 3,
     "ctr": 0,
     "position": 19.7
+  },
+  {
+    "requete": "audiobooks labs",
+    "clics": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 40
   },
   {
     "requete": "audiobookslab.com",
