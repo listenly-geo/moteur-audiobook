@@ -42,6 +42,13 @@
     "position": 21.5
   },
   {
+    "requete": "audiobookslab.com",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 2.5
+  },
+  {
     "requete": "@🐰: audiobooklabs.com",
     "clics": 0,
     "impressions": 1,
@@ -82,13 +89,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 40
-  },
-  {
-    "requete": "audiobookslab.com",
-    "clics": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 4
   },
   {
     "requete": "est ce une entreprise fiable ?",
