@@ -1,17 +1,17 @@
 [
   {
     "url": "https://www.audiobooklab.fr/",
-    "clics": 31,
-    "impressions": 141,
-    "ctr": 0.2199,
-    "position": 10.0
+    "clics": 32,
+    "impressions": 146,
+    "ctr": 0.2192,
+    "position": 10.1
   },
   {
     "url": "https://www.audiobooklab.fr/mentions-legales/",
-    "clics": 3,
-    "impressions": 27,
-    "ctr": 0.1111,
-    "position": 4.2
+    "clics": 4,
+    "impressions": 29,
+    "ctr": 0.1379,
+    "position": 4.0
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/comment-le-travail-editorial-peut-il-sauver-un-manuscript-et-pourquoi-est-ce-dou.html",
@@ -44,9 +44,9 @@
   {
     "url": "https://www.audiobooklab.fr/auteurs/",
     "clics": 1,
-    "impressions": 39,
-    "ctr": 0.0256,
-    "position": 2.1
+    "impressions": 41,
+    "ctr": 0.0244,
+    "position": 2.0
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/combien-dheures-par-jour-faut-il-ecrire-pour-etre-productif-en-tant-que-romancie.html",
@@ -110,6 +110,13 @@
     "impressions": 2,
     "ctr": 0,
     "position": 4.5
+  },
+  {
+    "url": "https://audiobooklab.fr/blog-audiobook/comment-la-solitude-et-lisolement-geographique-dune-enfance-ont-ils-nourri-ma-vo.html",
+    "clics": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/comment-labsence-de-formation-academique-formelle-en-cinema-refus-a-la-femis-a-t.html",
@@ -233,29 +240,29 @@
   {
     "url": "https://www.audiobooklab.fr/catalogue/",
     "clics": 0,
-    "impressions": 28,
-    "ctr": 0,
-    "position": 2.3
-  },
-  {
-    "url": "https://www.audiobooklab.fr/contact/",
-    "clics": 0,
-    "impressions": 23,
+    "impressions": 30,
     "ctr": 0,
     "position": 2.2
   },
   {
+    "url": "https://www.audiobooklab.fr/contact/",
+    "clics": 0,
+    "impressions": 25,
+    "ctr": 0,
+    "position": 2.1
+  },
+  {
     "url": "https://www.audiobooklab.fr/privacy-policy/",
     "clics": 0,
-    "impressions": 20,
+    "impressions": 23,
     "ctr": 0,
-    "position": 2.8
+    "position": 2.7
   },
   {
     "url": "https://www.audiobooklab.fr/terms-and-conditions/",
     "clics": 0,
-    "impressions": 12,
+    "impressions": 13,
     "ctr": 0,
-    "position": 2.7
+    "position": 2.5
   }
 ]

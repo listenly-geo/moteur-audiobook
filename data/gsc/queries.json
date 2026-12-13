@@ -1,24 +1,17 @@
 [
   {
     "requete": "audiobooklab",
-    "clics": 14,
-    "impressions": 41,
-    "ctr": 0.3415,
-    "position": 2.6
+    "clics": 16,
+    "impressions": 43,
+    "ctr": 0.3721,
+    "position": 2.5
   },
   {
     "requete": "audiobooklabs",
     "clics": 5,
     "impressions": 13,
     "ctr": 0.3846,
-    "position": 2.3
-  },
-  {
-    "requete": "audiobooks lab",
-    "clics": 2,
-    "impressions": 3,
-    "ctr": 0.6667,
-    "position": 2.3
+    "position": 2.8
   },
   {
     "requete": "alexis robino",
@@ -40,6 +33,20 @@
     "impressions": 21,
     "ctr": 0.0476,
     "position": 21.5
+  },
+  {
+    "requete": "audiobook labs",
+    "clics": 1,
+    "impressions": 5,
+    "ctr": 0.2,
+    "position": 20.8
+  },
+  {
+    "requete": "audiobooks lab",
+    "clics": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 3
   },
   {
     "requete": "audiobookslab.com",
@@ -75,13 +82,6 @@
     "impressions": 4,
     "ctr": 0,
     "position": 47.5
-  },
-  {
-    "requete": "audiobook labs",
-    "clics": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 19.7
   },
   {
     "requete": "audiobooks labs",
