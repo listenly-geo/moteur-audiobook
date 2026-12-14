@@ -1,16 +1,16 @@
 [
   {
     "requete": "audiobooklab",
-    "clics": 16,
-    "impressions": 43,
-    "ctr": 0.3721,
-    "position": 2.5
+    "clics": 15,
+    "impressions": 42,
+    "ctr": 0.3571,
+    "position": 2.6
   },
   {
     "requete": "audiobooklabs",
     "clics": 5,
-    "impressions": 13,
-    "ctr": 0.3846,
+    "impressions": 12,
+    "ctr": 0.4167,
     "position": 2.8
   },
   {
@@ -30,9 +30,9 @@
   {
     "requete": "audiobook lab",
     "clics": 1,
-    "impressions": 21,
-    "ctr": 0.0476,
-    "position": 21.5
+    "impressions": 20,
+    "ctr": 0.05,
+    "position": 20.6
   },
   {
     "requete": "audiobook labs",
@@ -89,13 +89,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 40
-  },
-  {
-    "requete": "est ce une entreprise fiable ?",
-    "clics": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 1
   },
   {
     "requete": "murielle joudet",
