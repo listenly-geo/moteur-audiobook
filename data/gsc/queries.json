@@ -1,17 +1,17 @@
 [
   {
     "requete": "audiobooklab",
-    "clics": 15,
-    "impressions": 43,
-    "ctr": 0.3488,
+    "clics": 16,
+    "impressions": 45,
+    "ctr": 0.3556,
     "position": 2.5
   },
   {
     "requete": "audiobooklabs",
     "clics": 5,
-    "impressions": 12,
-    "ctr": 0.4167,
-    "position": 2.8
+    "impressions": 13,
+    "ctr": 0.3846,
+    "position": 2.7
   },
   {
     "requete": "alexis robino",
@@ -37,9 +37,9 @@
   {
     "requete": "audiobook labs",
     "clics": 1,
-    "impressions": 5,
-    "ctr": 0.2,
-    "position": 20.8
+    "impressions": 8,
+    "ctr": 0.125,
+    "position": 27.4
   },
   {
     "requete": "audiobooks lab",
@@ -54,13 +54,6 @@
     "impressions": 2,
     "ctr": 0.5,
     "position": 2.5
-  },
-  {
-    "requete": "@🐰: audiobooklabs.com",
-    "clics": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 3
   },
   {
     "requete": "audio books lab",
