@@ -2,9 +2,9 @@
   {
     "requete": "audiobooklab",
     "clics": 16,
-    "impressions": 45,
-    "ctr": 0.3556,
-    "position": 2.5
+    "impressions": 47,
+    "ctr": 0.3404,
+    "position": 2.4
   },
   {
     "requete": "audiobooklabs",
@@ -82,6 +82,13 @@
     "impressions": 2,
     "ctr": 0,
     "position": 40
+  },
+  {
+    "requete": "audiobookslab",
+    "clics": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
   },
   {
     "requete": "murielle joudet",
