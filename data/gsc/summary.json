@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "periode": [
-    "2026-09-19",
-    "2026-12-16"
+    "2026-09-20",
+    "2026-12-17"
   ],
-  "pages_indexees": 39,
-  "total_clics": 43,
-  "total_impressions": 407,
+  "pages_indexees": 40,
+  "total_clics": 44,
+  "total_impressions": 414,
   "top_requete": {
     "requete": "audiobooklab",
-    "clics": 16,
-    "impressions": 44,
-    "ctr": 0.3636,
+    "clics": 17,
+    "impressions": 45,
+    "ctr": 0.3778,
     "position": 2.0
   },
   "top_page": {
     "url": "https://www.audiobooklab.fr/",
-    "clics": 34,
+    "clics": 35,
     "impressions": 159,
-    "ctr": 0.2138,
+    "ctr": 0.2201,
     "position": 10.4
   }
 }
