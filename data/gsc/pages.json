@@ -1,10 +1,10 @@
 [
   {
     "url": "https://www.audiobooklab.fr/",
-    "clics": 38,
-    "impressions": 186,
-    "ctr": 0.2043,
-    "position": 13.2
+    "clics": 37,
+    "impressions": 185,
+    "ctr": 0.2,
+    "position": 13.3
   },
   {
     "url": "https://www.audiobooklab.fr/mentions-legales/",
@@ -240,9 +240,9 @@
   {
     "url": "https://www.audiobooklab.fr/catalogue/",
     "clics": 0,
-    "impressions": 37,
+    "impressions": 38,
     "ctr": 0,
-    "position": 1.7
+    "position": 1.9
   },
   {
     "url": "https://www.audiobooklab.fr/contact/",
