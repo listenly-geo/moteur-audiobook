@@ -16,9 +16,9 @@
   {
     "requete": "audiobook labs",
     "clics": 2,
-    "impressions": 9,
-    "ctr": 0.2222,
-    "position": 24.6
+    "impressions": 10,
+    "ctr": 0.2,
+    "position": 22.7
   },
   {
     "requete": "audiobook lab",
@@ -86,9 +86,9 @@
   {
     "requete": "audiobooks labs",
     "clics": 0,
-    "impressions": 2,
+    "impressions": 4,
     "ctr": 0,
-    "position": 40
+    "position": 22.8
   },
   {
     "requete": "audiobookslab",
