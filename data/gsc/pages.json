@@ -1,17 +1,17 @@
 [
   {
     "url": "https://www.audiobooklab.fr/",
-    "clics": 37,
-    "impressions": 183,
-    "ctr": 0.2022,
-    "position": 13.4
+    "clics": 39,
+    "impressions": 187,
+    "ctr": 0.2086,
+    "position": 13.1
   },
   {
     "url": "https://www.audiobooklab.fr/mentions-legales/",
     "clics": 3,
-    "impressions": 39,
-    "ctr": 0.0769,
-    "position": 6.6
+    "impressions": 40,
+    "ctr": 0.075,
+    "position": 6.5
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/comment-le-travail-editorial-peut-il-sauver-un-manuscript-et-pourquoi-est-ce-dou.html",
@@ -44,9 +44,9 @@
   {
     "url": "https://www.audiobooklab.fr/auteurs/",
     "clics": 1,
-    "impressions": 48,
-    "ctr": 0.0208,
-    "position": 1.9
+    "impressions": 50,
+    "ctr": 0.02,
+    "position": 2.0
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/combien-dheures-par-jour-faut-il-ecrire-pour-etre-productif-en-tant-que-romancie.html",
@@ -240,23 +240,23 @@
   {
     "url": "https://www.audiobooklab.fr/catalogue/",
     "clics": 0,
-    "impressions": 38,
+    "impressions": 39,
     "ctr": 0,
     "position": 1.9
   },
   {
     "url": "https://www.audiobooklab.fr/contact/",
     "clics": 0,
-    "impressions": 33,
+    "impressions": 34,
     "ctr": 0,
     "position": 1.8
   },
   {
     "url": "https://www.audiobooklab.fr/privacy-policy/",
     "clics": 0,
-    "impressions": 30,
+    "impressions": 31,
     "ctr": 0,
-    "position": 2.4
+    "position": 2.3
   },
   {
     "url": "https://www.audiobooklab.fr/qui-sommes-nous/",
