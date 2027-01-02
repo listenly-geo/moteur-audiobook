@@ -1,10 +1,10 @@
 [
   {
     "url": "https://www.audiobooklab.fr/",
-    "clics": 39,
-    "impressions": 189,
-    "ctr": 0.2063,
-    "position": 13.2
+    "clics": 38,
+    "impressions": 187,
+    "ctr": 0.2032,
+    "position": 13.3
   },
   {
     "url": "https://www.audiobooklab.fr/mentions-legales/",
@@ -152,6 +152,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 9
+  },
+  {
+    "url": "https://audiobooklab.fr/blog-audiobook/comment-surmonter-la-peur-detre-juge-fou-ou-illegitime-quand-on-publie-un-premie.html",
+    "clics": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
   },
   {
     "url": "https://audiobooklab.fr/blog-audiobook/faut-il-absolument-maquiller-lecriture-quand-on-traite-de-sujets-graves-ou-polit.html",
